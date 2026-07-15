@@ -1,0 +1,386 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Times New Roman', Times, serif;
+    background:#f5f5f5;
+}
+
+a{
+    text-decoration:none;
+}
+
+span{
+    color:#B5FF08;
+}
+
+/*--------------------*/
+/* CABECERA */
+/*--------------------*/
+
+header{
+    background:rgb(255, 255, 255);
+    box-shadow:0 3px 10px rgba(0,0,0,.15);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 0;
+}
+
+.logo{
+    font-size:2rem;
+    font-weight:bold;
+    color:#222;
+}
+
+header nav{
+    display:flex;
+    gap:30px;
+    align-items:center;
+}
+
+header nav a{
+    color:#333;
+    font-weight:bold;
+    transition:.3s;
+}
+
+header nav a:hover{
+    color:rgb(59,76,230);
+}
+
+.login{
+    background:rgb(59,76,230);
+    color:white !important;
+    padding:10px 18px;
+    border-radius:8px;
+}
+
+.login:hover{
+    background:rgb(45,61,207);
+}
+
+/*--------------------*/
+/* HERO */
+/*--------------------*/
+
+#hero{
+    height:90vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+
+    background-image:
+    linear-gradient(
+        rgba(0,0,0,.55),
+        rgba(0,0,0,.55)
+    ),
+    url("img/Hero.png");
+
+    background-size:cover;
+    background-position:center;
+}
+
+#hero h1,
+#hero h2{
+    font-size:4rem;
+    margin-bottom:20px;
+}
+
+#hero p{
+    width:70%;
+    font-size:1.2rem;
+    margin-bottom:30px;
+}
+
+button{
+    padding:15px 35px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    background:rgb(59,76,230);
+    color:white;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    background:rgb(45,61,207);
+}
+
+/*--------------------*/
+/* SOMOS */
+/*--------------------*/
+
+#somos{
+    background:#8BC34A;
+    padding:70px 10%;
+    text-align:center;
+    color:white;
+}
+
+#somos h2,
+#somos h3{
+    font-size:2.7rem;
+    margin-bottom:25px;
+}
+
+#somos p{
+    font-size:18px;
+    margin-bottom:30px;
+}
+
+#somos ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:20px;
+}
+
+#somos li{
+    background:rgba(255,255,255,.2);
+    padding:12px 20px;
+    border-radius:8px;
+}
+
+/*--------------------*/
+/*CARRUSEL*/
+/*--------------------*/
+.carrusel {
+    margin: 20px auto;
+    width: 90%;
+    border-left : 5px solid rgb(0, 0, 0);
+    border-right : 5px solid rgb(0, 0, 0);
+    display: flex;
+    overflow-x: auto;
+    position: static;
+}
+
+.carrusel::-webkit-scrollbar {
+    display: none;
+    
+}
+.group {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5em;
+    animation: spin 45s infinite linear;
+    padding-right: 1em;
+    
+}
+
+.group .card1, .card2, .card3, .card4, .card5, .card6 {
+    flex: 0 0 10em;
+    height: 12em;
+    padding: 1em;
+    background-color: cornflowerblue;
+    font-size: 3rem;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+    color: white;
+    
+}
+
+.card1 {
+    
+    background-size: cover;
+    background-position: center;
+    background-image: linear-gradient( rgba(0,0,0,0.5) , rgba(0,0,0,0.5)),url(img/card1.png);
+}
+
+
+.card2 {
+     background-size: cover;
+     background-position: center;
+    background-image: linear-gradient( rgba(0,0,0,0.5) , rgba(0,0,0,0.5)),url(img/card2.png)
+}
+
+.card3 {
+     background-size: cover;
+     background-position: center;
+     background-image: linear-gradient( rgba(0,0,0,0.5) , rgba(0,0,0,0.5)),url(img/card3.png)
+
+}
+
+.card4 {
+    background-size: cover;
+    background-image: linear-gradient( rgba(0,0,0,0.5) , rgba(0,0,0,0.5)),url(img/card4.png)
+}
+
+.card5{
+     background-size: cover;
+     background-position: center;
+     background-image: linear-gradient( rgba(0,0,0,0.5) , rgba(0,0,0,0.5)),url(img/card5.png)
+}
+
+.card6 {
+     background-size: cover;
+     background-position: center;
+     background-image: linear-gradient( rgba(0,0,0,0.5) , rgba(0,0,0,0.5)),url(img/card6.png)
+}
+
+@keyframes spin {
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+/*--------------------*/
+/* CURSOS */
+/*--------------------*/
+
+#Orientiación-Cursero{
+    background:#dfeeff;
+    text-align:center;
+    padding:70px 20px;
+}
+
+#Orientiación-Cursero h1,
+#Orientiación-Cursero h2{
+    color:#333;
+    margin-bottom:20px;
+}
+
+/*--------------------*/
+/* FOOTER */
+/*--------------------*/
+
+footer{
+    background:#2d3dcf;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+/*--------------------*/
+/* RESPONSIVE */
+/*--------------------*/
+
+@media(max-width:768px){
+
+.container{
+    flex-direction:column;
+}
+
+header nav{
+    margin-top:20px;
+    flex-direction:column;
+    gap:15px;
+}
+
+#hero h1,
+#hero h2{
+    font-size:2.5rem;
+}
+
+#somos ul{
+    flex-direction:column;
+}
+
+}
+
+
+/*
+CARRUSEL
+*/
+
+.carousel {
+  position: relative;
+}
+
+.carousel__item {
+  height: 850px;
+  background: grey;
+  padding: 1em;
+  font-family: "Quicksand", sans-serif;
+  font-weight: bold;
+  font-size: 2em;
+  color: #ffffff;
+  display: none;
+    background-size:cover;
+    background-position:center;
+}
+
+.carousel__item.item--1 {
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url("img/Carrusel1.png");
+}
+
+.carousel__item.item--2 {
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url("img/Carrusel2.png"); 
+}
+
+.carousel__item.item--3 {
+  background-image: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)), url("img/Carrusel3.png"); 
+}
+
+/* Muestra el elemento si está seleccionado */
+.carousel__item--selected {
+  display: block;
+}
+
+
+.carousel__item--selected {
+  display: block;
+}
+
+.bloque{
+    text-align: center;
+    margin-top: 500px;
+    display: flex;
+    flex-direction: column;
+     align-items: center; /* Centra el texto y el botón horizontalmente */
+     gap: 30px;
+    
+}
+
+.bloque p {
+        font-size: 1.5em;
+        font-family: Verdana, Geneva, Tahoma, sans-serif ;
+        font-weight: bold;
+}
+.carousel__nav {
+  width: 100%;
+  padding: 20px 0;
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  text-align: center;
+}
+
+.carousel__button {
+  width: 10px;
+  height: 10px;
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.carousel__button--selected {
+  background: rgba(255, 255, 255, 0.5);
+}
+
+
